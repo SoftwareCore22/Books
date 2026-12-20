@@ -5,18 +5,16 @@ The 8051 Microcontroller and Embedded Systems - Muhammad Ali Mazidi
 The AVR Microcontroller and Embedded Systems - Muhammad Ali Mazidi
 Arduino Uno R3 - Internet
 The STM32F103 ARM Microcontroller and Embedded Systems - Muhammad Ali Mazidi
-Mastering the FreeRTOS Real Time Kernel - Richard Barry
 
 ENGINEERING -
 Introductory Circuit Analysis - Robert L. Boylestad
 Circuit Theory Analysis and Synthesis - Abhijit Chakrabarti
 Electronic Devices and Circuit Theory - Robert L. Boylestad
-Pulse and Digital Circuits - A. Anand Kumar
-Electronic Circuit Analysis - K. Lal Kishore
-Microelectronics Circuit Analysis and Design - Donald A. Neamen
-Linear Integrated Circuits - D. Roy Choudhary
-Control Systems Engineering - B.S. Manke
 Fundamentals of Digital Circuits - A. Anand Kumar
+Control Systems Engineering - S. Salivahanan
+Electromagnetic Fields and Waves - S. Salivahanan
+Microwave Engineering - Sushrut Das
+Antenna and Wave Propagation - A.K. Gautam
 Getting Started with MATLAB - Rudra Pratap
 Signals and Systems - Tarun Kumar Rawat
 Digital Signal Processing - Tarun Kumar Rawat
@@ -31,6 +29,7 @@ Trignometry
 Functions and Graphs
 Differential Calculus
 Integral Calculus
+Calculus - Joel Hass
 
 PHYSICS -
 Understanding Physics - D.C. Pandey
